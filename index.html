@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CyberAware – Cybersecurity Awareness Platform</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Source+Sans+3:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav aria-label="Main"><b>CyberAware</b>
+<a href="#home">Home</a><a href="#learn">Learn</a><a href="#phish">Phishing Simulator</a><a href="#quiz">Quiz</a><a href="#password">Password Checker</a><a href="#tips">Tips</a></nav>
+
+<section id="home" class="hero">
+<h1>Learn to spot the attack before you click.</h1>
+<p class="lead">CyberAware is a free, hands-on platform that teaches everyday internet users how to recognize scams, protect their accounts, and test what they’ve learned.</p>
+<div class="url" aria-label="Example of a fake link"><small>Which part of this link tells you it’s fake?</small>https://<span class="ok">paypal</span>.<span class="no">account-verify-login</span>.<span class="ok">com</span>/secure
+<small>The real domain is the part right before the first “/”: here it’s <b>account-verify-login.com</b>, not PayPal.</small></div>
+<div class="row"><a class="btn" href="#phish" style="text-decoration:none">Try the phishing simulator</a><a class="btn ghost" href="#learn" style="text-decoration:none">Start learning</a></div>
+
+<h2 style="margin-top:56px">Why it matters</h2>
+<div class="grid">
+<div class="card"><div class="stat">~7 in 10</div>Data breaches involve a human element, such as a click, a mistake, or a stolen password (Verizon DBIR 2024).</div>
+<div class="card"><div class="stat">#1</div>Phishing is one of the most common ways attackers get their first access to an account or network.</div>
+<div class="card"><div class="stat">2 min</div>Is all it takes to turn on two-factor authentication and block most account takeovers.</div></div>
+
+<h2 style="margin-top:48px">Quick protection tips</h2>
+<div class="grid">
+<div class="card">Don’t open links from unknown senders.</div><div class="card">Turn on two-factor authentication.</div><div class="card">Use a different password for every site.</div><div class="card">Keep your phone and apps updated.</div></div>
+
+<h2 style="margin-top:48px">Current threats to know about</h2>
+<div class="grid">
+<div class="card"><h3>Smishing</h3>Fake delivery or bank text messages that push you to a fake payment page.</div>
+<div class="card"><h3>QR-code phishing</h3>Stickers or emails with QR codes that lead to fake login pages. Check the link your phone shows before opening it.</div>
+<div class="card"><h3>Voice-clone scams</h3>Calls that sound like a family member asking for urgent money. Hang up and call them back on their known number.</div></div>
+</section>
+
+<section id="learn">
+<h2>Learn cybersecurity</h2>
+<div class="tabs" role="tablist" id="tabs"></div>
+<div class="card" id="lesson" role="tabpanel" aria-live="polite"></div>
+</section>
+
+<section id="phish">
+<h2>Phishing simulator</h2>
+<p class="lead">Read each email like you would in your inbox. Is it <b>Phishing</b> or <b>Safe</b>?</p>
+<div id="pBox"></div>
+</section>
+
+<section id="quiz">
+<h2>Security quiz</h2>
+<div class="card" id="qBox"></div>
+</section>
+
+<section id="password">
+<h2>Password strength checker</h2>
+<p class="lead">Type a practice password. Everything is checked inside your browser: nothing is saved or sent anywhere.</p>
+<div class="card">
+<label for="pw" class="hide">Practice password</label>
+<input id="pw" type="password" autocomplete="off" spellcheck="false" placeholder="Type a practice password">
+<div class="row"><button class="btn ghost" id="eye">Show</button></div>
+<div class="bar" aria-hidden="true"><i id="pbar"></i></div>
+<p><b id="plabel">Waiting for input</b> <span id="ptime" style="color:var(--mute)"></span></p>
+<ul class="chk" id="pchk"></ul>
+<p id="padv" style="color:var(--mute)"></p>
+</div>
+</section>
+
+<section id="tips">
+<h2>Security tips</h2>
+<p class="lead">Tick the habits you already follow.</p>
+<div class="bar"><i id="tbar" style="background:var(--safe)"></i></div><p id="tcount" style="color:var(--mute)"></p>
+<div class="grid" id="tGrid"></div>
+</section>
+
+<footer>CyberAware · Educational project for cybersecurity awareness. All emails and links in the simulator are fictional.</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
